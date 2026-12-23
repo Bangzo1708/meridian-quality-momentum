@@ -1,0 +1,5 @@
+*.log
+*-state.json
+*-secret.json
+.env
+node_modules/
